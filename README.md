@@ -4,7 +4,7 @@
 
 “我是动物吗？” 同桌的玩家按 **Y** 回答是，按 **N** 回答否。提问者看得到哪边票多，听不清语音时也能继续猜。
 
-[**下载 v0.2 安装包**](https://github.com/errorhonko/StuckOnMe-SOMVote/raw/refs/heads/main/downloads/SOMVote-LAN-v0.2.zip) · [安装、升级与卸载](INSTALL.md) · [反馈问题](https://github.com/errorhonko/StuckOnMe-SOMVote/issues)
+[**下载 v0.2 安装包**](https://github.com/errorhonko/StuckOnMe-SOMVote/releases/download/v0.2/SOMVote-LAN-v0.2.zip) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3859796688) · [安装、升级与卸载](INSTALL.md) · [最新版本](https://github.com/errorhonko/StuckOnMe-SOMVote/releases/latest) · [反馈问题](https://github.com/errorhonko/StuckOnMe-SOMVote/issues)
 
 > **订阅工坊后还要手动安装。** 房主和参加投票的朋友都要装。压缩包已附 UE4SS 4.0.0，已有加载器的玩家请先看[升级说明](INSTALL.md)，避免覆盖其他 Mod。
 
